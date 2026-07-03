@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Талас и Баткен — Легенды и Сокровища Регионов</title>
+    <!-- Tailwind CSS v4 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+    <!-- Кнопка Назад на Главную -->
+    <div class="fixed top-6 left-6 z-50">
+        <a href="index.html#regions" class="bg-white/90 backdrop-blur-md text-slate-900 font-semibold px-5 py-3 rounded-xl shadow-md border border-slate-200/50 hover:bg-amber-600 hover:text-white hover:border-amber-600 transition duration-300 flex items-center gap-2 group">
+            <i class="fas fa-arrow-left transition-transform group-hover:-translate-x-1"></i> На главную
+        </a>
+    </div>
+
+    <!-- Главный баннер (Hero) -->
+    <header class="relative h-[60vh] flex items-end bg-cover bg-center" style="background-image: linear-gradient(to bottom, rgba(15, 23, 42, 0.2), rgba(15, 23, 42, 0.85)), url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1920&q=80');">
+        <div class="max-w-5xl mx-auto px-6 w-full pb-12 relative z-10 text-white">
+            <span class="text-amber-400 font-bold uppercase tracking-wider text-xs bg-amber-400/10 border border-amber-400/20 px-3 py-1 rounded-md mb-3 inline-block">Древняя доблесть и дикая природа</span>
+            <h1 class="text-4xl sm:text-6xl font-black tracking-tight mb-4">Талас и Баткен</h1>
+            <p class="text-slate-300 text-base sm:text-lg max-w-2xl font-light">
+                Откройте для себя эпическую родину великого Манаса на северо-западе и загадочный, цветущий край неприступных скал на самом юге страны.
+            </p>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="max-w-5xl mx-auto px-6 py-16">
+        
+        <!-- РАЗДЕЛ 1: ТАЛАС -->
+        <section class="mb-20">
+            <div class="flex items-center gap-4 mb-6">
+                <span class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center text-xl font-bold">🏹</span>
+                <h2 class="text-3xl font-extrabold text-slate-950">Таласская область — Земля Манаса</h2>
+            </div>
+            
+            <p class="text-slate-600 text-lg leading-relaxed mb-8">
+                Талас — это сравнительно небольшой, но исторически бесценный регион, со всех сторон окруженный горными хребтами. Именно здесь разворачивались события, описанные в великом эпосе «Манас». Этот край дышит легендами о батырах, а местная земля славится своей плодородностью и знаменитой таласской фасолью.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Гумбез Манаса -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-xs group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1590073844006-33379778ae09?auto=format&fit=crop&w=800&q=80" alt="Гумбез Манаса" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Гумбез Манаса (Манас Ордо)</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">
+                            Древний мавзолей XIV века с уникальной резной терракотовой облицовкой. По легенде, он был воздвигнут для погребения самого героя Манаса. Сегодня это огромный духовно-исторический комплекс, куда люди приезжают со всей страны, чтобы прикоснуться к истокам кыргызской культуры.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Беш-Таш -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-xs group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80" alt="Природный парк Беш-Таш" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Национальный парк «Беш-Таш»</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">
+                            Живописное ущелье с одноименной бирюзовой рекой и высокогорным озером на высоте около 3000 метров. Название переводится как «Пять камней». Здесь можно увидеть первозданную альпийскую флору, диких архаров и насладиться тишиной, вдали от больших туристических маршрутов.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-slate-200 my-16">
+
+        <!-- РАЗДЕЛ 2: БАТКЕН -->
+        <section class="mb-16">
+            <div class="flex items-center gap-4 mb-6">
+                <span class="w-12 h-12 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center text-xl font-bold">🌸</span>
+                <h2 class="text-3xl font-extrabold text-slate-950">Баткенская область — Край цветка Айгуль</h2>
+            </div>
+            
+            <p class="text-slate-600 text-lg leading-relaxed mb-8">
+                Баткен — самый отдаленный юго-западный регион Кыргызстана. Это удивительное место контрастов: суровые, отвесные скалы, привлекающие альпинистов мирового уровня, здесь сменяются цветущими абрикосовыми садами, плоды которых считаются самыми сладкими в Азии.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <!-- Цветок Айгуль -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-xs group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Цветок Айгуль" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Мистический цветок Айгуль</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">
+                            Редчайший цветок (Рябчик Эдуарда), который растет только на склонах одной горы Айгуль-Таш. Он занесен в Красную книгу. Цветет Айгуль всего две недели в апреле, выпуская колокольчатые оранжевые бутоны. Существует красивая и печальная легенда о девушке, в честь которой назван этот капризный цветок.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Крепость Кан -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-xs group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="Крепость Кан" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Крепость Кан и ущелье Каравшин</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">
+                            Историческое городище и остатки крепости кокандского периода. А для любителей экстремального туризма Баткен открывает ущелье Каравшин — «Азиатскую Патагонию». Это гигантские гранитные вертикальные стены, бросающие вызов лучшим скалолазам планеты.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Интересные факты -->
+            <div class="bg-slate-900 text-white rounded-3xl p-8 md:p-12 relative overflow-hidden">
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(244,63,94,0.15),transparent_40%)]"></div>
+                <h3 class="text-2xl font-bold mb-6 text-rose-400"><i class="fas fa-cookie-bite mr-2"></i> Чем уникальны вкусы Баткена?</h3>
+                <p class="text-slate-300 leading-relaxed mb-4">
+                    Баткен славится своим "урюком". Из-за обилия солнца баткенский абрикос высыхает прямо на ветках деревьев, сохраняя все полезные свойства и приобретая неповторимый медовый вкус. Местные жители делают из него компоты, десерты и экспортируют по всему миру.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Подвал (Footer) -->
+    <footer class="bg-slate-900 text-slate-500 py-8 border-t border-slate-800 text-center text-sm">
+        <p>&copy; 2026 KG.Explore — Путеводитель по Таласу и Баткену</p>
+    </footer>
+
+</body>
+</html>

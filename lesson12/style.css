@@ -1,0 +1,92 @@
+/* Общие сбросы и шрифты */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f172a; /* Темно-синий глубокий фон (slate-900) */
+    color: #f8fafc; /* Светлый текст */
+    padding: 40px 20px;
+}
+
+/* Контейнер для карточек (Сетка) */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Стили карточки товара */
+.product-card {
+    background-color: #1e293b; /* Чуть более светлый синий для карточек */
+    border: 1px solid #334155;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2), 0 2px 4px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Эффект при наведении на карточку */
+.product-card:hover {
+    transform: translateY(-5px);
+    border-color: #3b82f6; /* Элегантный синий акцент */
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.4), 0 10px 10px -5px rgba(0, 0, 0, 0.3);
+}
+
+/* Контейнер для изображения (чтобы все картинки были одного размера) */
+.img-container {
+    width: 100%;
+    height: 220px;
+    background-color: #0f172a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 15px;
+    border-bottom: 1px solid #334155;
+}
+
+.product-img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* Сохраняет пропорции товара */
+    transition: transform 0.5s ease;
+}
+
+/* Легкий зум картинки при наведении */
+.product-card:hover .product-img {
+    transform: scale(1.05);
+}
+
+/* Блок с информацией */
+.product-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex-grow: 1; /* Растягивает карточки по высоте */
+    justify-content: space-between;
+}
+
+/* Название товара */
+.product-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #f1f5f9;
+    line-height: 1.4;
+}
+
+/* Цена */
+.product-price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #3b82f6; /* Яркий акцент на цену */
+    margin-top: auto;
+}

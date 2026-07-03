@@ -1,0 +1,149 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #ffdee9 0%, #b5fffc 100%);
+  margin: 0;
+  padding: 40px 20px;
+  min-height: 100vh;
+  color: #333;
+}
+
+.app-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Форма */
+.form-container, .table-container {
+  background: #fffdf9;
+  padding: 30px;
+  border-radius: 24px;
+  box-shadow: 0 15px 35px rgba(145, 92, 115, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  color: #2b2b2b;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 18px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: #555;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #e3ded7;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+  outline: none;
+  border-color: #801336;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-submit {
+  background: linear-gradient(135deg, #801336 0%, #47093a 100%);
+  color: white;
+  border: none;
+  flex: 1;
+  padding: 14px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.btn-cancel {
+  background: #e3ded7;
+  color: #555;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+/* Стили Таблицы */
+.table-responsive {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+
+th, td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 12px;
+  color: #777;
+  background-color: #faf6f0;
+}
+
+.table-img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #fff;
+}
+
+/* Кнопки действий (Экшены) */
+.btn-edit {
+  background: #eef7ee;
+  color: #2e7d32;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-right: 5px;
+}
+
+.btn-delete {
+  background: #ffebee;
+  color: #c62828;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-edit:hover { background: #dcedc8; }
+.btn-delete:hover { background: #ffcdd2; }

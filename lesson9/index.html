@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Kyrgyzstan — Интерактивный путеводитель по Небесным Горам</title>
+    <!-- Tailwind CSS v4 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts for premium look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- НАВИГАЦИЯ (Navbar) -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="text-2xl font-extrabold tracking-tight bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent">
+                KG<span class="text-amber-500">.</span>Explore
+            </a>
+            <div class="hidden md:flex items-center space-x-8 font-medium text-sm text-slate-600">
+                <a href="#about-project" class="hover:text-emerald-600 transition">О проекте</a>
+                <a href="#about-country" class="hover:text-emerald-600 transition">О Кыргызстане</a>
+                <a href="#regions" class="hover:text-emerald-600 transition">Области и места</a>
+            </div>
+            <a href="#regions" class="bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition shadow-sm shadow-emerald-600/10">
+                Начать обзор
+            </a>
+        </div>
+    </nav>
+
+    <!-- ГЛАВНЫЙ ЭКРАН (Hero Section) -->
+    <header class="relative h-[95vh] flex items-center justify-center bg-cover bg-center overflow-hidden" style="background-image: linear-gradient(to bottom, rgba(15, 23, 42, 0.3), rgba(15, 23, 42, 0.75)), url('https://images.unsplash.com/photo-1569530593440-e4eddf75c7b1?auto=format&fit=crop&w=1920&q=80');">
+        <div class="relative z-10 text-center text-white px-4 max-w-4xl mx-auto mt-16">
+            <span class="text-amber-400 font-bold tracking-widest uppercase text-xs bg-amber-400/10 border border-amber-400/20 px-4 py-1.5 rounded-full inline-block mb-6 backdrop-blur-xs">
+                ✨ Открой для себя Центральную Азию
+            </span>
+            <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight leading-tight mb-6 drop-shadow-sm">
+                Кыргызстан — Земля Первозданной Красоты
+            </h1>
+            <p class="text-base sm:text-lg md:text-xl text-slate-200/90 max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+                Интерактивный медиа-путеводитель по заснеженным вершинам Тянь-Шаня, кристальным озерам, диким ущельям и вековым кочевым традициям.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#regions" class="w-full sm:w-auto bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-2xl shadow-lg shadow-emerald-500/20 transition-all transform hover:-translate-y-0.5">
+                    Исследовать области <i class="fas fa-compass ml-2"></i>
+                </a>
+                <a href="#about-project" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white font-semibold px-8 py-4 rounded-2xl backdrop-blur-md transition border border-white/20">
+                    О проекте
+                </a>
+            </div>
+        </div>
+        <!-- Плавное размытие снизу -->
+        <div class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-slate-50 to-transparent"></div>
+    </header>
+
+    <!-- БЛОК 1: О ПРОЕКТЕ -->
+    <section id="about-project" class="py-24 px-6 max-w-7xl mx-auto scroll-mt-20">
+        <div class="bg-white rounded-3xl p-8 md:p-16 shadow-xs border border-slate-100 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7">
+                <div class="w-12 h-12 rounded-2xl bg-emerald-50 flex items-center justify-center text-emerald-600 mb-6 text-xl shadow-xs">
+                    <i class="fas fa-info-circle"></i>
+                </div>
+                <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight sm:text-4xl mb-6">Что это за сайт?</h2>
+                <p class="text-slate-600 text-base sm:text-lg leading-relaxed mb-6">
+                    Этот проект создан для того, чтобы стать вашей "персональной картой вдохновения". Здесь собраны самые кинематографичные, исторически значимые и порой скрытые от глаз обычных туристов локации Кыргызстана. 
+                </p>
+                <p class="text-slate-600 text-base sm:text-lg leading-relaxed mb-8">
+                    Мы разделили карту на ключевые регионы и города. Кликнув на любую область, вы получите полноценный гайд: тонны качественных фотографий, готовые маршруты, исторические справки, секреты локальных гидов и практические советы для идеального путешествия.
+                </p>
+                <div class="flex flex-wrap gap-4 text-sm font-semibold text-slate-700">
+                    <span class="bg-slate-100 px-4 py-2 rounded-xl"><i class="fas fa-camera text-emerald-500 mr-2"></i> Сотни фото</span>
+                    <span class="bg-slate-100 px-4 py-2 rounded-xl"><i class="fas fa-map-marked-alt text-emerald-500 mr-2"></i> 7 областей + столица</span>
+                    <span class="bg-slate-100 px-4 py-2 rounded-xl"><i class="fas fa-route text-emerald-500 mr-2"></i> Локальные инсайды</span>
+                </div>
+            </div>
+            <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+                <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=400&q=80" class="rounded-2xl h-48 w-full object-cover shadow-sm" alt="Юрта">
+                <img src="https://images.unsplash.com/photo-1518156677180-95a2893f3e9f?auto=format&fit=crop&w=400&q=80" class="rounded-2xl h-48 w-full object-cover shadow-sm mt-6" alt="Горы">
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 2: ИНФОРМАЦИЯ О КЫРГЫЗСТАНЕ -->
+    <section id="about-country" class="py-20 bg-slate-900 text-white relative overflow-hidden scroll-mt-20">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(16,185,129,0.08),transparent_50%)]"></div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="max-w-3xl mb-16">
+                <span class="text-emerald-400 font-bold uppercase tracking-wider text-xs">Масштаб величия</span>
+                <h2 class="text-3xl sm:text-5xl font-extrabold mt-3 mb-6 tracking-tight">Удивительный Кыргызстан в цифрах и фактах</h2>
+                <p class="text-slate-400 text-lg leading-relaxed">
+                    Страна, где облака цепляются за вершины пиков, а гостеприимство заложено в ДНК каждого жителя. Вот почему Кыргызстан привлекает исследователей со всего мира.
+                </p>
+            </div>
+
+            <!-- Сетка фактов -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-xs">
+                    <div class="text-emerald-400 text-4xl font-black mb-4">94%</div>
+                    <h3 class="text-xl font-bold mb-2">Горный рельеф</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Более 90% всей территории находится на высоте выше 1500 метров над уровнем моря. Величественные горные системы Тянь-Шаня и Памиро-Алая пронизывают всю страну.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-xs">
+                    <div class="text-amber-400 text-4xl font-black mb-4">№2</div>
+                    <h3 class="text-xl font-bold mb-2">Озеро Иссык-Куль</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Второе по величине высокогорное озеро в мире после Титикаки. Оно никогда не замерзает, благодаря чему и получило свое название («Горячее озеро»).</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-xs">
+                    <div class="text-teal-400 text-4xl font-black mb-4">500 000</div>
+                    <h3 class="text-xl font-bold mb-2">Эпос «Манас»</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Величайшее устное наследие кыргызского народа. Книга рекордов Гиннесса признала его самым объемным эпосом в мире — он длиннее Илиады и Одиссеи вместе взятых.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 3: ОБЛАСТИ И МЕСТА (Сетка карточек с переходами) -->
+    <section id="regions" class="py-24 px-6 max-w-7xl mx-auto scroll-mt-20">
+        <div class="text-center max-w-3xl mx-auto mb-20">
+            <span class="text-emerald-600 font-bold uppercase tracking-wider text-xs bg-emerald-50 px-4 py-1.5 rounded-full">Интерактивная карта регионов</span>
+            <h2 class="text-3xl sm:text-5xl font-extrabold mt-4 mb-6 text-slate-900 tracking-tight">Выберите направление</h2>
+            <p class="text-slate-500 text-lg">Каждый уголок страны скрывает свои сокровища. Переходите на страницы областей, чтобы изучить их в мельчайших деталях.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Карточка 1: БИШКЕК -->
+            <div class="group bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col h-full">
+                <div class="relative overflow-hidden h-64">
+                    <img src="https://tripplanet.ru/wp-content/uploads/asia/kyrgyzstan/bishkek/dostoprimechatelnosti-bishkeka.jpg" alt="Бишкек" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md text-slate-900 text-xs font-bold px-3 py-1.5 rounded-xl uppercase tracking-wider shadow-sm">Столица</div>
+                </div>
+                <div class="p-8 flex flex-col flex-grow">
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3 group-hover:text-emerald-600 transition">Бишкек</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8 flex-grow">
+                        Динамичный культурный центр, утопающий в зелени дубовых парков. Советский модернизм здесь гармонично соседствует с современными арт-пространствами, кофейнями и величественным видом на Ала-Тоо.
+                    </p>
+                    <a href="./bishkek.html" class="w-full text-center bg-slate-900 group-hover:bg-emerald-600 text-white font-semibold py-4 rounded-2xl transition duration-300 shadow-sm">
+                        Изучить Бишкек <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Карточка 2: ИССЫК-КУЛЬ -->
+            <div class="group bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col h-full">
+                <div class="relative overflow-hidden h-64">
+                    <img src="https://cdn.getyourguide.com/image/format=auto,fit=crop,gravity=auto,quality=60,width=400,height=265,dpr=2/tour_img/2557f18a4e15195491d2be861a591210799f7ede54fe858f5f2366def04f69e8.jpg" alt="Иссык-Куль" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md text-slate-900 text-xs font-bold px-3 py-1.5 rounded-xl uppercase tracking-wider shadow-sm">Курортный край</div>
+                </div>
+                <div class="p-8 flex flex-col flex-grow">
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3 group-hover:text-emerald-600 transition">Иссык-Кульская область</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8 flex-grow">
+                        Сердце туризма. Огромное соленое озеро, марсианские пейзажи каньона «Сказка», дикие ущелья Григорьевское и Семеновское, а также треккинг-центр Каракол.
+                    </p>
+                    <a href="./kol.html" class="w-full text-center bg-slate-900 group-hover:bg-emerald-600 text-white font-semibold py-4 rounded-2xl transition duration-300 shadow-sm">
+                        Смотреть фото и гид <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Карточка 3: ОШ -->
+            <div class="group bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col h-full">
+                <div class="relative overflow-hidden h-64">
+                    <img src="https://static.tildacdn.com/tild6664-6438-4435-b833-366231313431/a392801d-7bfa-4f00-9.jpg" alt="Ош" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md text-slate-900 text-xs font-bold px-3 py-1.5 rounded-xl uppercase tracking-wider shadow-sm">История 3000 лет</div>
+                </div>
+                <div class="p-8 flex flex-col flex-grow">
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3 group-hover:text-emerald-600 transition">Ошская область</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8 flex-grow">
+                        Древний южный колорит. Священная гора Сулайман-Тоо (ЮНЕСКО), легендарные шумные восточные базары, невероятная памирская трасса и узбекско-кыргызская гастрономия.
+                    </p>
+                    <a href="./osh.html" class="w-full text-center bg-slate-900 group-hover:bg-emerald-600 text-white font-semibold py-4 rounded-2xl transition duration-300 shadow-sm">
+                        Отправиться на юг <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Карточка 4: НАРЫН -->
+            <div class="group bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col h-full">
+                <div class="relative overflow-hidden h-64">
+                    <img src="https://sputnik.kg/img/07e5/06/19/1052997855_0:229:2731:1765_1920x0_80_0_0_ef2296819e54c58bf71d85cd975c9ad6.jpg" alt="Нарын" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md text-slate-900 text-xs font-bold px-3 py-1.5 rounded-xl uppercase tracking-wider shadow-sm">Настоящий кочевой дух</div>
+                </div>
+                <div class="p-8 flex flex-col flex-grow">
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3 group-hover:text-emerald-600 transition">Нарынская область</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8 flex-grow">
+                        Самый суровый, высокогорный и завораживающий регион. Здесь находится зеркальное озеро Сон-Куль, окруженное юртами, и древняя крепость Таш-Рабат.
+                    </p>
+                    <a href="./naryn.html" class="w-full text-center bg-slate-900 group-hover:bg-emerald-600 text-white font-semibold py-4 rounded-2xl transition duration-300 shadow-sm">
+                        Исследовать Нарын <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Карточка 5: ДЖАЛАЛ-АБАД -->
+            <div class="group bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col h-full">
+                <div class="relative overflow-hidden h-64">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzm3OpyrzQIITdusF78IwMVjIgNOxmZk8R0_VSmIpaKwB_7HBjdG95bgPV&s=10" alt="Джалал-Абад" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md text-slate-900 text-xs font-bold px-3 py-1.5 rounded-xl uppercase tracking-wider shadow-sm">Оазис лесов</div>
+                </div>
+                <div class="p-8 flex flex-col flex-grow">
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3 group-hover:text-emerald-600 transition">Джалал-Абадская область</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8 flex-grow">
+                        Край реликтовых ореховых лесов Арсланбоб, биосферного заповедника Сары-Челек с изумрудной водой и живописных каскадов Токтогульского водохранилища.
+                    </p>
+                    <a href="./jalal-abad.html" class="w-full text-center bg-slate-900 group-hover:bg-emerald-600 text-white font-semibold py-4 rounded-2xl transition duration-300 shadow-sm">
+                        Открыть биосферу <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Карточка 6: ТАЛАС И БАТКЕН -->
+            <div class="group bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col h-full">
+                <div class="relative overflow-hidden h-64">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80" alt="Талас" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md text-slate-900 text-xs font-bold px-3 py-1.5 rounded-xl uppercase tracking-wider shadow-sm">Эпос и Цветы</div>
+                </div>
+                <div class="p-8 flex flex-col flex-grow">
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3 group-hover:text-emerald-600 transition">Талас и Баткен</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8 flex-grow">
+                        Талас — родина Манаса с его знаменитым Гумбезом. Баткен — край мистических пещер, абрикосовых садов и редчайшего цветка Айгуль, растущего на склонах гор.
+                    </p>
+                    <a href="./tal-bat.html" class="w-full text-center bg-slate-900 group-hover:bg-emerald-600 text-white font-semibold py-4 rounded-2xl transition duration-300 shadow-sm">
+                        Узнать легенды <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ (Footer) -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800 text-center text-sm">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="text-white font-bold text-lg">KG.Explore</div>
+            <p>&copy; 2026 Интерактивный путеводитель. Все права защищены. Сделано профессионально с Tailwind CSS.</p>
+            <div class="flex space-x-4 text-base">
+                <a href="#" class="hover:text-white"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-white"><i class="fab fa-telegram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

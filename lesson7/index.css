@@ -1,0 +1,401 @@
+/* 1 фрагмент */
+.kov {
+    width: 310px;
+    height: 450px;
+    border: 1px solid rgb(236, 234, 234);
+    border-radius: 3px;
+    position: relative;
+}
+
+.kov .img1 {
+    width: 260px;
+    height: 250px;
+    position: absolute;
+    left: 20px;
+}
+
+
+.kov   .btn-hit{
+    left: 20px;
+    background-color: rgb(244, 48, 9);
+    color: aliceblue;
+    position: absolute;
+    top: 10px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.kov    .btn-pop{
+    left: 70px;
+    background-color: rgb(21, 136, 236) ;
+    color: aliceblue;
+    position: absolute;
+    top: 10px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.kov .btn-ac{
+    right: 50px;
+    background-color: rgb(218, 27, 27) ;
+    color: aliceblue;
+    position: absolute;
+    top: 10px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+h3 {
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+.kov    .p1{
+    font-size: 18px;
+    font-family:Arial, Helvetica, sans-serif;
+    position:absolute;
+    top: 250px;
+    padding: 0 15px;
+    margin: 6px;
+}
+
+.price {
+    color: red;
+    position: absolute;
+    bottom: 35px;
+    font-size: 25px;
+    font-family: 'Montserrat', sans-serif;
+    left: 30px;
+}
+
+.old-price {
+    color: gray;
+    position: absolute;
+    bottom: 60px;
+    font-family: 'Montserrat', sans-serif;
+    left: 30px;
+}
+
+ .btn-perc {
+    background-color: red;
+    color: aliceblue;
+    position: absolute;
+    bottom: 60px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    left: 110px;      
+}
+.ay {
+    border: 2px solid red;
+    width: 25px;
+    height: 35px;
+    position: absolute;
+    right: 30px;
+    padding: 3px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    bottom: 35px;
+
+}
+/* 1 фрагмент готов */
+
+
+/* 2 фрагмент */
+.kov2 {
+    width: 310px;
+    height: 450px;
+    border: 1px solid rgb(236, 234, 234);
+    border-radius: 3px;
+    position: relative;
+
+}
+
+.kov2 .img2 {
+    width: 260px;
+    height: 250px;
+    position: absolute;
+    padding: 20px 15px;
+}
+
+.kov2    .btn-pop2{
+    left: 20px;
+    background-color: rgb(21, 136, 236);
+    color: aliceblue;
+    position: absolute;
+    top: 10px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.kov2 .btn-ac2{
+    left: 140px;
+    background-color:rgb(218, 27, 27);
+    color: aliceblue;
+    position: absolute;
+    top: 10px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.kov2    .p2{
+    font-size: 18px;
+    font-family:Arial, Helvetica, sans-serif;
+    position:absolute;
+    top: 280px;
+    padding: 0 15px;
+    margin: 6px;
+}
+
+.price2 {
+    color: red;
+    position: absolute;
+    bottom: 35px;
+    font-size: 25px;
+    font-family: 'Montserrat', sans-serif;
+    left: 30px;
+}
+
+.old-price2 {
+    color: gray;
+    position: absolute;
+    bottom: 60px;
+    font-family: 'Montserrat', sans-serif;
+    left: 30px;
+}
+
+.btn-perc2 {
+    background-color: red;
+    color: aliceblue;
+    position: absolute;
+    bottom: 60px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    left: 110px;      
+}
+
+.ay2 {
+    border: 2px solid red;
+    width: 25px;
+    height: 35px;
+    position: absolute;
+    right: 30px;
+    padding: 3px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    bottom: 35px;
+
+}
+/* 2 фрагмент готов */
+
+
+/* 3 фрагмент */
+.kov3 {
+    width: 310px;
+    height: 450px;
+    border: 1px solid rgb(236, 234, 234);
+    border-radius: 3px;
+    position: relative;
+
+}
+
+.kov3 .img3 {
+    width: 260px;
+    height: 250px;
+    position: absolute;
+    padding: 20px 15px;
+}
+
+.kov3    .btn-pop3{
+    left: 20px;
+    background-color: rgb(21, 136, 236);
+    color: aliceblue;
+    position: absolute;
+    top: 10px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.kov3 .btn-ac3{
+    left: 140px;
+    background-color: rgb(218, 27, 27);
+    color: aliceblue;
+    position: absolute;
+    top: 10px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.kov3    .p3{
+    font-size: 18px;
+    font-family:Arial, Helvetica, sans-serif;
+    position:absolute;
+    top: 260px;
+    padding: 0 15px;
+    margin: 6px;
+}
+
+.price3 {
+    color: red;
+    position: absolute;
+    bottom: 35px;
+    font-size: 25px;
+    font-family: 'Montserrat', sans-serif;
+    left: 30px;
+}
+
+.old-price3 {
+    color: gray;
+    position: absolute;
+    bottom: 60px;
+    font-family: 'Montserrat', sans-serif;
+    left: 30px;
+}
+
+.btn-perc3 {
+    background-color: red;
+    color: aliceblue;
+    position: absolute;
+    bottom: 60px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    left: 110px;      
+}
+
+.ay3 {
+    border: 2px solid red;
+    width: 25px;
+    height: 35px;
+    position: absolute;
+    right: 30px;
+    padding: 3px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    bottom: 35px;
+
+}
+/* 3 фрагмент готов */
+
+
+
+/* 4 фрагмент  */
+.kov4 {
+    width: 310px;
+    height: 450px;
+    border: 1px solid rgb(236, 234, 234);
+    border-radius: 3px;
+    position: relative;
+
+}
+
+.kov4 .img4 {
+    width: 260px;
+    height: 250px;
+    position: absolute;
+    padding: 20px 15px;
+}
+
+
+.kov4 .btn-ac4{
+    left: 40px;
+    background-color:rgb(218, 27, 27);
+    color: aliceblue;
+    position: absolute;
+    top: 10px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.kov4    .p4{
+    font-size: 18px;
+    font-family:Arial, Helvetica, sans-serif;
+    position:absolute;
+    top: 260px;
+    padding: 0 15px;
+    margin: 6px;
+}
+
+.price4 {
+    color: red;
+    position: absolute;
+    bottom: 35px;
+    font-size: 25px;
+    font-family: 'Montserrat', sans-serif;
+    left: 30px;
+}
+
+.old-price4 {
+    color: gray;
+    position: absolute;
+    bottom: 60px;
+    font-family: 'Montserrat', sans-serif;
+    left: 30px;
+}
+
+.btn-perc4 {
+    background-color: red;
+    color: aliceblue;
+    position: absolute;
+    bottom: 60px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    left: 110px;      
+}
+
+.ay4 {
+    border: 2px solid red;
+    width: 25px;
+    height: 35px;
+    position: absolute;
+    right: 30px;
+    padding: 3px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    bottom: 35px;
+
+}
+/* 4 фрагмент готов */
+
+
+
+.kov , .kov2 , .kov3 , .kov4 {
+     display: inline-block;
+    vertical-align: top;
+    margin-right: 20px;
+    
+}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Иссык-Кульская область — Священная Жемчужина Тянь-Шаня</title>
+    <!-- Tailwind CSS v4 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+    <!-- Кнопка Назад на Главную -->
+    <div class="fixed top-6 left-6 z-50">
+        <a href="index.html#regions" class="bg-white/90 backdrop-blur-md text-slate-900 font-semibold px-5 py-3 rounded-xl shadow-md border border-slate-200/50 hover:bg-cyan-600 hover:text-white hover:border-cyan-600 transition duration-300 flex items-center gap-2 group">
+            <i class="fas fa-arrow-left transition-transform group-hover:-translate-x-1"></i> На главную
+        </a>
+    </div>
+
+    <!-- Главный баннер Иссык-Куля (Hero) -->
+    <header class="relative h-[65vh] flex items-end bg-cover bg-center" style="background-image: linear-gradient(to bottom, rgba(15, 23, 42, 0.15), rgba(15, 23, 42, 0.85)), url('https://images.unsplash.com/photo-1518156677180-95a2893f3e9f?auto=format&fit=crop&w=1920&q=80');">
+        <div class="max-w-5xl mx-auto px-6 w-full pb-12 relative z-10 text-white">
+            <span class="text-cyan-400 font-bold uppercase tracking-wider text-xs bg-cyan-400/10 border border-cyan-400/20 px-3 py-1 rounded-md mb-3 inline-block">Главный курортный регион</span>
+            <h1 class="text-4xl sm:text-6xl font-black tracking-tight mb-4">Магия озера Иссык-Куль</h1>
+            <p class="text-slate-300 text-base sm:text-lg max-w-2xl font-light">
+                Второе по величине высокогорное озеро в мире. Кристально чистая солоноватая вода, окруженная кольцом хребтов Терскей и Кунгей Ала-Тоо, которая никогда не замерзает.
+            </p>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="max-w-5xl mx-auto px-6 py-16">
+        
+        <!-- Описание области -->
+        <div class="prose max-w-none text-slate-600 text-lg leading-relaxed mb-16">
+            <p class="mb-6">
+                Иссык-Куль — это не просто озеро, это целая экосистема, поражающая разнообразием ландшафтов. Северный берег (с центром в городе Чолпон-Ата) знаменит своими песчаными пляжами, развитыми санаториями, отелями и бурной ночной жизнью. Южный берег — это рай для интровертов, диких путешественников и любителей первозданной эко-природы.
+            </p>
+            <p>
+                Уникальный микроклимат позволяет совмещать пляжный отдых с альпинизмом, купание в горячих радоновых источниках и прогулки по ущельям, где вековые тянь-шаньские ели уходят прямо в ледники.
+            </p>
+        </div>
+
+        <!-- КРАСИВАЯ ФОТОГАЛЕРЕЯ И ЛОКАЦИИ -->
+        <h2 class="text-3xl font-extrabold text-slate-950 mb-8"><i class="fas fa-water text-cyan-600 mr-2"></i> Что посмотреть на Иссык-Куле?</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20">
+            
+            <!-- Локация 1: Каньон Сказка -->
+            <div class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-xs group">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://dwc.kg/wp-content/uploads/2023/05/c_vasca_5.jpg" alt="Каньон Сказка" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Каньон «Сказка»</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        Нереальные марсианские пейзажи на Южном берегу озера. Из-за эрозии глины и песчаника здесь образовались причудливые красные замки, башни и фигуры животных. В солнечный день каньон переливается десятками оттенков золотого, оранжевого и багрового цветов.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Локация 2: Ущелье Барскоон -->
+            <div class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-xs group">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://dwc.kg/wp-content/uploads/2023/05/nastol.com_.ua-241722.jpg" alt="Ущелье Барскоон" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Ущелье Барскоон и Водопады</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        Грандиозное ущелье с многометровыми тянь-шаньскими елями. Оно известно своими оглушительными водопадами: «Слезы барса», «Борода аксакала» и «Брызги шампанского». Также здесь установлен памятник Юрию Гагарину, который очень любил отдыхать в этих краях.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Локация 3: Город Каракол -->
+            <div class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-xs group">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://perspectum.info/wp-content/uploads/2022/02/6-3-1024x576.jpg" alt="Каракол Дунганская мечеть" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Каракол — Культурный Сплав</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        Административный центр области у подножия высочайших пиков. Город знаменит уникальной деревянной Дунганской мечетью (построенной без единого гвоздя в китайском стиле) и старинным Свято-Троицким православным собором из дерева.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Локация 4: Григорьевское и Семеновское ущелья -->
+            <div class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-xs group">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/87/3d/b9/caption.jpg?w=1200&h=-1&s=1" alt="Ущелья Иссык-Куля" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Два ущелья: Григорьевское и Семеновское</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        Самые популярные ущелья Северного берега. Летом здесь раскидываются юрточные городки, где можно познакомиться с бытом кочевников, покататься на лошадях, посмотреть на шоу беркутчи (охота с орлом) и попробовать свежий горный мед.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ИНТЕРЕСНЫЕ СОВЕТЫ ТУРИСТУ -->
+        <div class="bg-slate-900 text-white rounded-3xl p-8 md:p-12 relative overflow-hidden">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(6,182,212,0.15),transparent_40%)]"></div>
+            <h3 class="text-2xl font-bold mb-6 text-cyan-400"><i class="fas fa-compass mr-2"></i> Главные ритуалы на Иссык-Куле</h3>
+            
+            <ul class="space-y-4 text-slate-300">
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-cyan-400 mt-1"></i>
+                    <span>Попробовать легендарное "Каракольское Ашлян-Фу" — острое, холодное уйгурское блюдо с лапшой, крахмалом и соусом, которое подают с горячим пирожком с картошкой. Идеальный гастрономический шок!</span>
+                </li>
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-cyan-400 mt-1"></i>
+                    <span>Искупаться на «Диком» Южном берегу на закате, когда солнце уходит за горные вершины, окрашивая воду в фиолетовые оттенки.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-cyan-400 mt-1"></i>
+                    <span>Принять горячие минеральные ванны в открытых термальных источниках "Алтын-Арашан" или "Ак-Суу".</span>
+                </li>
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-cyan-400 mt-1"></i>
+                    <span>Совершить лодочную прогулку на теплоходе прямо в центр озера, чтобы увидеть, насколько глубокая и прозрачная здесь вода.</span>
+                </li>
+            </ul>
+        </div>
+
+    </main>
+
+    <!-- Подвал (Footer) -->
+    <footer class="bg-slate-900 text-slate-500 py-8 border-t border-slate-800 text-center text-sm">
+        <p>&copy; 2026 KG.Explore — Путеводитель по Иссык-Кулю</p>
+    </footer>
+
+</body>
+</html>

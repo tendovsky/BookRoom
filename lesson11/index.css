@@ -1,0 +1,423 @@
+/* Базовые настройки, чтобы убрать лишние отступы у страницы */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+html    {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: #f2f1ce;
+}
+
+p {
+  color: #f2f1ce;
+  margin-left: 15px;
+  padding: 10px 10px;
+}
+
+.par {
+  background-color: #2e2101;
+  margin-top: 10px;
+}
+
+.item-nav {
+  background-color: #97934f;
+  border-radius: 20px;
+  border: 1px solid #2e2101;
+}
+
+
+/* Стили самого хедера */
+.site-header {
+    display: flex;             /* Включает режим строки (флексбокс) */
+    justify-content: space-between; /* Логотип уходит влево, навигация — вправо */
+    align-items: center;       /* Выравнивает их ровно по центру (по вертикали) */
+    
+    padding: 20px 40px;        /* Внутренние отступы: 20px сверху/снизу, 40px по бокам */
+    background-color: #54400c; /* Светло-серый приятный фон */
+    border-bottom: 4px solid #e3da5c; /* Тонкая линия снизу */
+}
+
+/* Ссылка-логотип */
+.logo a {
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #edeaea;
+}
+
+/* Стили для ссылок внутри ТВОЕЙ навигации */
+.navigation1 a {
+    text-decoration: none;
+    color: #edeaea;
+    margin-left: 20px; /* Отступ между ссылками, чтобы они не слипались */
+    position: relative;
+}
+
+/* Эффект при наведении на ссылки в меню */
+.navigation a:hover {
+    color: #000;
+}
+.navigation2 {
+    margin-top: 10px;
+    background-color: #b0ac68;
+    border-radius: 4px;
+    border:2px solid #54400c;
+    padding: 20px 40px;
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+section {
+    height: 2500px;
+    padding-top: 50px;
+    padding-left: 20px;
+    color: #564009;
+    scroll-margin-top: 70px;
+
+
+}
+a {
+    color: #3d2d06;
+    text-decoration: none;
+    padding: 10px 30px;
+    font-size: 18px;
+    text-transform: uppercase;
+  }
+
+/* det card css start */
+/* Контейнер карточки */
+.det-card {
+  background: #ffffff;
+  border-radius: 24px;
+  border: 2px solid #5a4713;
+  margin-top: 30px;
+  width: 340px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.det-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Контейнер для картинки и бейджа */
+.image-container {
+  position: relative;
+  width: 100%;
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Изображение пиццы */
+.det-img {
+  width: 90%;
+  max-width: 260px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.1));
+}
+
+
+/* Контентная часть */
+.card-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Заголовок */
+.det-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111111;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+/* Кнопка с ценой */
+.price-button {
+  background-color: #d5d072;
+  color: #111111;
+  border: none;
+  border-radius: 100px;
+  padding: 12px 32px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+  width: 80%;
+  max-width: 200px;
+}
+
+.price-button:hover {
+  background-color: #dfdcb2;
+}
+
+.price-button:active {
+  transform: scale(0.98);
+}
+.det-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+/* det card css end */
+
+/* fn card css start */
+/* Контейнер карточки */
+.fn-card {
+  background: #ffffff;
+  border-radius: 24px;
+  border: 2px solid #5a4713;
+  margin-top: 30px;
+  width: 340px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fn-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Изображение fn */
+.fn-img {
+  width: 90%;
+  max-width: 260px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.1));
+}
+
+
+/* Заголовок */
+.fn-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111111;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.fn-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+/* fn card css end */
+
+/* rm card css start */
+/* Контейнер карточки */
+.rm-card {
+  background: #ffffff;
+  border-radius: 24px;
+  border: 2px solid #5a4713;
+  margin-top: 30px;
+  width: 340px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rm-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Изображение rm */
+.rm-img {
+  width: 90%;
+  max-width: 260px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.1));
+}
+
+
+/* Заголовок */
+.rm-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111111;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.rm-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+/* rm card css end */
+
+/* kl card css start */
+/* Контейнер карточки */
+.kl-card {
+  background: #ffffff;
+  border-radius: 24px;
+  border: 2px solid #5a4713;
+  margin-top: 30px;
+  width: 340px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kl-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Изображение kl */
+.kl-img {
+  width: 90%;
+  max-width: 260px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.1));
+}
+
+
+/* Заголовок */
+.kl-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111111;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.kl-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+/* kl card css end */
+
+/* sf card css start */
+/* Контейнер карточки */
+.sf-card {
+  background: #ffffff;
+  border-radius: 24px;
+  border: 2px solid #5a4713;
+  margin-top: 30px;
+  width: 340px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sf-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Изображение kl */
+.sf-img {
+  width: 90%;
+  max-width: 260px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.1));
+}
+
+
+/* Заголовок */
+.sf-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111111;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.sf-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+/* sf card css end */
+
+/* ps card css start */
+/* Контейнер карточки */
+.ps-card {
+  background: #ffffff;
+  border-radius: 24px;
+  border: 2px solid #5a4713;
+  margin-top: 30px;
+  width: 340px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ps-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Изображение kl */
+.ps-img {
+  width: 90%;
+  max-width: 260px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.1));
+}
+
+
+/* Заголовок */
+.ps-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111111;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.ps-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+/* ps card css end */
